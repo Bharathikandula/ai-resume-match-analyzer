@@ -370,14 +370,6 @@ This project is for educational and portfolio purposes only. The analysis should
 
 ---
 
-## 👤 Author
-
-**Adithya Anil**
-AI Engineer / DevOps Engineer
-GitHub: [aadi090204](https://github.com/aadi090204)
-
----
-
 <div align="center">
 <i>Built as a full-stack AI project exploring resume parsing, prompt engineering, ATS-style keyword analysis, and career-focused AI assistance.</i>
 </div>
